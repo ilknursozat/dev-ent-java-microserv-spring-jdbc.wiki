@@ -45,49 +45,39 @@
 
   ```curl "http://ec2-34-211-148-82.us-west-2.compute.amazonaws.com:8080/spring-jdbc/getEvents?type=zoom&location=virtual"```
 
-**Get Events**
+**Add User**
 ----
-  Returns a list of events in json format.
+  Creates a new user.
 
 * **URL**
 
-  /spring-jdbc/getEvents
+  /spring-jdbc/addUser
 
 * **Method:**
 
-  `GET`
+  `POST`
   
 *  **URL Params**
 
-   **Optional:**
- 
-   `type=[String]`
-
-   `location=[String]`
-
+   None
+   
 * **Data Params**
 
-  None
+  "{"email": "<EMAIL>", "firstName": "<FIRSTNAME>", "lastName": "<LASTNAME>", "cityOfResidence": "<CITYOFRESIDENCE>", 
+  "stateOfResidence": "STATEOFRESIDENCE>", "address": "<ADDRESS>", "zipcode": "<ZIPCODE>"}
+
 
 * **Success Response:**
 
   * **Code:** 200 <br />
     **Content:** 
 
-    `[{"id":10,"type":"zoom","name":"spring info session",
-
-      "startDateTime":"2020-08-18T18:30:00","endDateTime":"2020-08-18T21:30:00",
-
-      "location":"virtual","organizerUserId":123,"ticketAmount":50.00,"serviceFee" :0.50},
-
-    {"id":12,"type":"party","name":"End of Summer Party","startDateTime":"2020-08-18T18:30:00",
-
-      "endDateTime":"2020-08-18T23:30:00","location":"Civic Center","organizerUserId":123,
-
-      "ticketAmount":25.00,"serviceFee":1.25}]`
+    `1 user added.`
  
 * **Error Response:**
 
 * **Sample Call:**
 
-  ```curl "http://ec2-34-211-148-82.us-west-2.compute.amazonaws.com:8080/spring-jdbc/getEvents?type=zoom&location=virtual"```
+  ```curl -i -H "Accept: application/json" -H "Content-Type:application/json" -X POST --data "{\"email\": \"ususpect@gmail.com\", 
+     \"firstName\": \"Usual\", \"lastName\": \"Suspect\", \"cityOfResidence\": \"Berkeley\", \"stateOfResidence\": \"CA\", 
+     \"address\": \"675 Main St.\", \"zipcode\": \"94705\"}" "http://ec2-34-211-148-82.us-west-2.compute.amazonaws.com:8080/spring-jdbc/addUser"```
