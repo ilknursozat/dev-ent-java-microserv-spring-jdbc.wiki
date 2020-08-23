@@ -1,4 +1,4 @@
-**Get Events **
+** Get Events **
 ----
   Returns a list of events in json format.
 
