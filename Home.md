@@ -179,3 +179,36 @@
 * **Sample Call:**
 
    ```curl -i -H "Accept: application/json" -H "Content-Type:application/json" -X POST --data "{\"eventId\": 125, \"userId\": 225,  \"paymentMethod\": \"PayPal\"}" "http://ec2-34-211-148-82.us-west-2.compute.amazonaws.com:8080/spring-jdbc/registerEvent"```
+
+**Delete Registration**
+----
+  Deletes user's registration to an event.
+
+* **URL**
+
+  /spring-jdbc/deleteRegistration
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   None
+   
+* **Data Params**
+
+   "id=<REGISTRATIONID>" 
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** 
+
+    `1 registration deleted.`
+ 
+* **Error Response:**
+
+* **Sample Call:**
+
+   ```curl -i -H "Accept: application/json" -H "Content-Type:application/x-www-form-urlencoded" -X POST -d "id=3" "http://ec2-34-211-148-82.us-west-2.compute.amazonaws.com:8080/spring-jdbc/deleteRegistration"```
