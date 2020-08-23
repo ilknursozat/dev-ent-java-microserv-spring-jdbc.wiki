@@ -97,7 +97,7 @@
    
 * **Data Params**
 
-  "{"userId": <USERID>, "driverLicenseNumber": "<DRIVERLICENSENUMBER>", "driverLicenseState": "<DRIVERLICENSESTATE>"}"
+  "{"userId": \<USERID\>, "driverLicenseNumber": "\<DRIVERLICENSENUMBER\>", "driverLicenseState": "\<DRIVERLICENSESTATE\>"}"
 
 * **Success Response:**
 
@@ -130,8 +130,8 @@
    
 * **Data Params**
 
-   "{"type": "<EVENTTYPE>", "name": "<EVENTNAME>", "startDateTime": "<STARTDATETIME>", "endDateTime": "<ENDDATETIME>", 
-   "location": "<LOCATION>", "organizerUserId": <ORGANIZERID>, "ticketAmount": <TICKETAMOUNT>, "serviceFee": <SERVICEFEE>}"
+   "{"type": "\<EVENTTYPE\>", "name": "\<EVENTNAME\>", "startDateTime": "\<STARTDATETIME\>", "endDateTime": "\<ENDDATETIME\>", 
+   "location": "\<LOCATION\>", "organizerUserId": \<ORGANIZERID\>, "ticketAmount": \<TICKETAMOUNT\>, "serviceFee": \<SERVICEFEE\>}"
 
 * **Success Response:**
 
@@ -164,7 +164,7 @@
    
 * **Data Params**
 
-   "{"eventId": <EVENTID>, "userId": <USERID>,  "paymentMethod": "<PAYMENTMETHOD>"}"
+   "{"eventId": \<EVENTID\>, "userId": \<USERID\>,  "paymentMethod": "\<PAYMENTMETHOD\>"}"
 
 * **Success Response:**
 
@@ -197,7 +197,7 @@
    
 * **Data Params**
 
-   "id=<REGISTRATIONID>" 
+   "id=\<REGISTRATIONID\>" 
 
 * **Success Response:**
 
