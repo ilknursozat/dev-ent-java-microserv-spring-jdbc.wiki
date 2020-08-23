@@ -63,7 +63,7 @@
    
 * **Data Params**
 
-  "{"email": "EMAIL", "firstName": "<FIRSTNAME>", "lastName": "<LASTNAME>", "cityOfResidence": "<CITYOFRESIDENCE>", "stateOfResidence": "STATEOFRESIDENCE>", "address": "<ADDRESS>", "zipcode": "<ZIPCODE>"}
+  "{"email": "\<EMAIL\>", "firstName": "\<FIRSTNAME\>", "lastName": "\<LASTNAME\>", "cityOfResidence": "\<CITYOFRESIDENCE\>", "stateOfResidence": "\<STATEOFRESIDENCE\>", "address": "\<ADDRESS\>", "zipcode": "\<ZIPCODE\>"}
 
 
 * **Success Response:**
