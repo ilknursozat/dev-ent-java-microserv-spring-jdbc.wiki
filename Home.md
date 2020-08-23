@@ -146,5 +146,6 @@
 * **Sample Call:**
 
    ```curl -i -H "Accept: application/json" -H "Content-Type:application/json" -X POST --data "{\"type\": \"party\", \"name\": \
-    "Dance Party\", \"startDateTime\": \"2020-08-22T18:30:00\", \"endDateTime\": \"2020-08-22T23:30:00\", \"location\": \"SF Temple\", 
-     \"organizerUserId\": 123, \"ticketAmount\": 25.00, \"serviceFee\": 1.25}" "http://ec2-34-211-148-82.us-west-2.compute.amazonaws.com:8080/spring-jdbc/addEvent"```
+"Dance Party\", \"startDateTime\": \"2020-08-22T18:30:00\", \"endDateTime\": \"2020-08-22T23:30:00\", \"location\": \"SF Temple\", \"organizerUserId\": 123, \"ticketAmount\": 25.00, \"
+serviceFee\": 1.25}" "http://ec2-34-211-148-82.us-west-2.compute.amazonaws.com:8080/spring-jdbc/addEvent"
+"```
