@@ -15,6 +15,7 @@
    **Optional:**
  
    `type=[String]`
+
    `location=[String]`
 
 * **Data Params**
