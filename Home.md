@@ -79,3 +79,38 @@
 * **Sample Call:**
 
    ```curl -i -H "Accept: application/json" -H "Content-Type:application/json" -X POST --data "{\"email\": \"ususpect@gmail.com\", \"firstName\": \"Usual\", \"lastName\": \"Suspect\", \"cityOfResidence\": \"Berkeley\", \"stateOfResidence\": \"CA\", \"address\": \"675 Main St.\", \"zipcode\": \"94705\"}" "http://ec2-34-211-148-82.us-west-2.compute.amazonaws.com:8080/spring-jdbc/addUser"```
+
+**Add Organizer**
+----
+  Creates a new organizer user.
+
+* **URL**
+
+  /spring-jdbc/addOrganizer
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   None
+   
+* **Data Params**
+
+  "{"userId": <USERID>, "driverLicenseNumber": "<DRIVERLICENSENUMBER>", "driverLicenseState": "<DRIVERLICENSESTATE>"}"
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** 
+
+    `1 organizer added.`
+ 
+* **Error Response:**
+
+* **Sample Call:**
+
+   ```curl -i -H "Accept: application/json" -H "Content-Type:application/json" -X POST --data "{\"userId\": 123, 
+      \"driverLicenseNumber\": \"G12345897\", \"driverLicenseState\": \"CA\"}" 
+      "http://ec2-34-211-148-82.us-west-2.compute.amazonaws.com:8080/spring-jdbc/addOrganizer"```
