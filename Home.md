@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /getEvents
+  /spring-jdbc/getEvents
 
 * **Method:**
 
